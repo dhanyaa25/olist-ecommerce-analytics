@@ -130,28 +130,27 @@ Reset Filters buttons.
 Provides a consolidated view of business performance,
 merchandise sales, orders, customers and delivery efficiency.
 
-![Executive Overview](01_executive_overview.png)
+![Executive Overview](screenshots/01_executive_overview.png)
 
 ### 2. Sales and Product Intelligence
 
 Explores monthly sales growth, product category contributions,
 seller state performance and category rankings.
 
-![Sales and Products](02_sales_products.png)
-
+![Sales and Products](screenshots/02_sales_products.png)
 ### 3. Customer Intelligence
 
 Analyses one-time and repeat customers, average customer
 spending, geographical distribution and payment preferences.
 
-![Customer Intelligence](03_customer_intelligence.png)
+![Customer Intelligence](screenshots/03_customer_intelligence.png)
 
 ### 4. Logistics and Customer Satisfaction
 
 Evaluates regional delivery duration, late delivery rates
 and customer ratings by delivery performance.
 
-![Logistics and Satisfaction](04_logistics_satisfaction.png)
+![Logistics and Satisfaction](screenshots/04_logistics_satisfaction.png)
 
 ## Key Analytical Findings
 
